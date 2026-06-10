@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Tiêu đề</title>
+    <!-- Open Graph cho Facebook -->
+    <meta property="og:title" content="Tiêu đề hấp dẫn">
+    <meta property="og:description" content="Mô tả thu hút">
+    <meta property="og:image" content="https://yourdomain.com/anh.jpg">
+    <meta property="og:url" content="https://yourdomain.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Tên site">
+
+    <!-- Redirect bằng JavaScript cho người dùng thật -->
+    <script>
+    // Bot Facebook thường không thực thi JavaScript,
+    // nên sẽ không bị redirect và chỉ thấy thẻ meta ở trên.
+    (function() {
+        // Kiểm tra sơ bộ nếu là bot Facebook (chỉ để chắc chắn, thường không cần)
+        var ua = navigator.userAgent || '';
+        if (!/facebookexternalhit|Facebot|facebookcatalog/i.test(ua)) {
+            // Người dùng thật -> chuyển hướng ngay, không lưu lịch sử
+            window.location.replace('https://t.co/N6b44RMXNc');
+        }
+    })();
+    </script>
+</head>
+<body>
+    <p>Đang chuyển hướng...</p>
+    <!-- Nội dung này chỉ hiển thị nếu JavaScript bị tắt hoặc là bot -->
+</body>
+</html>
